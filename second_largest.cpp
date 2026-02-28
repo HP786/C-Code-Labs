@@ -9,7 +9,7 @@ int max;
 // under the promise the vector has at least two elements
 int secondLargest(const std::vector<int>& vec) {
   std::vector<int> tvec = vec;
-  if (tvec.size() > 2){
+  if (tvec.size() >= 2){
     auto maximum = std::max_element(tvec.begin(), tvec.end());
 
     tvec.erase(maximum);
